@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ARCHIVES - R.L731 "Etoile du Temple"</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+<link href="styles.css" rel="stylesheet"/>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen">
+<!-- Header -->
+<header class="bg-gradient-to-r from-blue-800 to-indigo-900 text-white shadow-2xl">
+<div class="container mx-auto px-6 py-8">
+<div class="flex flex-col items-center space-y-4">
+<!-- Logo Container -->
+<div class="flex items-center justify-center mb-4" id="logoContainer">
+<img alt="Logo" class="h-20 w-auto hidden" id="logoImage" src=""/>
+<button class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-lg transition-colors duration-200 flex items-center space-x-2" id="addLogoBtn">
+<i class="w-5 h-5" data-lucide="image"></i>
+<span>Ajouter Logo</span>
+</button>
+</div>
+<!-- Title -->
+<h1 class="text-4xl font-bold text-center tracking-wide">
+                    ARCHIVES - R.L731 "Etoile du Temple"
+                </h1>
+<!-- Subtitle -->
+<p class="text-xl text-center text-blue-200 max-w-4xl">
+                    La navigation et la consultation des documents sont autorisées par degré et au moyen des identifiants communiqués.
+                </p>
+</div>
+</div>
+</header>
+<!-- Navigation Tabs -->
+<nav class="bg-white shadow-lg border-b-4 border-blue-600">
+<div class="container mx-auto px-6">
+<div class="flex justify-center space-x-1">
+<button class="nav-tab active px-6 py-4 font-semibold text-blue-600 border-b-4 border-blue-600 hover:bg-blue-50 transition-all duration-200" id="homeTab">
+<i class="w-5 h-5 inline mr-2" data-lucide="home"></i>Accueil
+                </button>
+<button class="nav-tab px-6 py-4 font-semibold text-gray-600 border-b-4 border-transparent hover:text-blue-600 hover:border-blue-300 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed" disabled="" id="apprentiTab">
+<i class="w-5 h-5 inline mr-2" data-lucide="user"></i>1er Degré R.E.A.A
+                </button>
+<button class="nav-tab px-6 py-4 font-semibold text-gray-600 border-b-4 border-transparent hover:text-blue-600 hover:border-blue-300 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed" disabled="" id="compagnonTab">
+<i class="w-5 h-5 inline mr-2" data-lucide="users"></i>2ème Degré R.E.A.A
+                </button>
+<button class="nav-tab px-6 py-4 font-semibold text-gray-600 border-b-4 border-transparent hover:text-blue-600 hover:border-blue-300 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed" disabled="" id="maitreTab">
+<i class="w-5 h-5 inline mr-2" data-lucide="crown"></i>3ème Degré R.E.A.A
+                </button>
+<button class="nav-tab px-6 py-4 font-semibold text-gray-600 border-b-4 border-transparent hover:text-blue-600 hover:border-blue-300 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed" disabled="" id="histoireTab">
+<i class="w-5 h-5 inline mr-2" data-lucide="book-open"></i>Histoire
+                </button>
+<button class="nav-tab px-6 py-4 font-semibold text-gray-600 border-b-4 border-transparent hover:text-blue-600 hover:border-blue-300 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed" disabled="" id="mediaTab">
+<i class="w-5 h-5 inline mr-2" data-lucide="camera"></i>Photos &amp; Vidéos
+                </button>
+<button class="nav-tab px-6 py-4 font-semibold text-gray-600 border-b-4 border-transparent hover:text-blue-600 hover:border-blue-300 transition-all duration-200 hidden" id="adminTab">
+<i class="w-5 h-5 inline mr-2" data-lucide="settings"></i>Administration
+                </button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="container mx-auto px-6 py-8">
+<!-- Home Page -->
+<div class="page-content" id="homePage">
+<!-- Login Section -->
+<div class="text-center mb-12">
+<button class="bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white px-8 py-4 rounded-xl font-semibold text-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200" id="loginBtn">
+<i class="w-6 h-6 inline mr-2" data-lucide="log-in"></i>
+                    Accès Membres
+                </button>
+</div>
+<!-- Degree Cards -->
+<div class="grid md:grid-cols-3 gap-8 mb-12 hidden" id="degreeCards">
+<!-- Apprenti Card -->
+<div class="degree-card bg-white rounded-2xl shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 border-l-8 border-blue-500" data-level="1">
+<div class="p-8">
+<div class="flex items-center mb-6">
+<div class="bg-blue-100 p-4 rounded-full mr-4">
+<i class="w-8 h-8 text-blue-600" data-lucide="user"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-800">1er Degré R.E.A.A</h3>
+</div>
+<div class="space-y-3">
+<div class="category-item flex items-center p-3 rounded-lg hover:bg-blue-50 cursor-pointer transition-colors duration-200" data-category="adherents" data-level="1">
+<i class="w-5 h-5 text-blue-600 mr-3" data-lucide="users"></i>
+<span class="font-medium">👥 Adhérents</span>
+</div>
+<div class="category-item flex items-center p-3 rounded-lg hover:bg-blue-50 cursor-pointer transition-colors duration-200" data-category="planche_apprenti" data-level="1">
+<i class="w-5 h-5 text-blue-600 mr-3" data-lucide="file-text"></i>
+<span class="font-medium">📄 Planches d'Apprenti</span>
+</div>
+<div class="category-item flex items-center p-3 rounded-lg hover:bg-blue-50 cursor-pointer transition-colors duration-200" data-category="planche_maitre_1" data-level="1">
+<i class="w-5 h-5 text-blue-600 mr-3" data-lucide="scroll"></i>
+<span class="font-medium">📜 Planches de Maître 1er Degré</span>
+</div>
+<div class="category-item flex items-center p-3 rounded-lg hover:bg-blue-50 cursor-pointer transition-colors duration-200" data-category="planche_tracee_1" data-level="1">
+<i class="w-5 h-5 text-blue-600 mr-3" data-lucide="edit"></i>
+<span class="font-medium">✏️ Planches tracées 1er Degré</span>
+</div>
+<div class="category-item flex items-center p-3 rounded-lg hover:bg-blue-50 cursor-pointer transition-colors duration-200" data-category="mot_orateur_1" data-level="1">
+<i class="w-5 h-5 text-blue-600 mr-3" data-lucide="mic"></i>
+<span class="font-medium">🎤 Mots de l'Orateur 1er Degré</span>
+</div>
+<div class="category-item flex items-center p-3 rounded-lg hover:bg-blue-50 cursor-pointer transition-colors duration-200" data-category="rituel_1" data-level="1">
+<i class="w-5 h-5 text-blue-600 mr-3" data-lucide="book"></i>
+<span class="font-medium">📚 Rituels 1er Degré</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Compagnon Card -->
+<div class="degree-card bg-white rounded-2xl shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 border-l-8 border-green-500" data-level="2">
+<div class="p-8">
+<div class="flex items-center mb-6">
+<div class="bg-green-100 p-4 rounded-full mr-4">
+<i class="w-8 h-8 text-green-600" data-lucide="users"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-800">2ème Degré R.E.A.A</h3>
+</div>
+<div class="space-y-3">
+<div class="category-item flex items-center p-3 rounded-lg hover:bg-green-50 cursor-pointer transition-colors duration-200" data-category="adherents" data-level="2">
+<i class="w-5 h-5 text-green-600 mr-3" data-lucide="users"></i>
+<span class="font-medium">👥 Adhérents</span>
+</div>
+<div class="category-item flex items-center p-3 rounded-lg hover:bg-green-50 cursor-pointer transition-colors duration-200" data-category="planche_compagnon" data-level="2">
+<i class="w-5 h-5 text-green-600 mr-3" data-lucide="file-text"></i>
+<span class="font-medium">📄 Planches de Compagnon</span>
+</div>
+<div class="category-item flex items-center p-3 rounded-lg hover:bg-green-50 cursor-pointer transition-colors duration-200" data-category="planche_tracee_2" data-level="2">
+<i class="w-5 h-5 text-green-600 mr-3" data-lucide="edit"></i>
+<span class="font-medium">✏️ Planches tracées 2ème Degré</span>
+</div>
+<div class="category-item flex items-center p-3 rounded-lg hover:bg-green-50 cursor-pointer transition-colors duration-200" data-category="mot_orateur_2" data-level="2">
+<i class="w-5 h-5 text-green-600 mr-3" data-lucide="mic"></i>
+<span class="font-medium">🎤 Mots de l'Orateur 2ème Degré</span>
+</div>
+<div class="category-item flex items-center p-3 rounded-lg hover:bg-green-50 cursor-pointer transition-colors duration-200" data-category="rituel_2" data-level="2">
+<i class="w-5 h-5 text-green-600 mr-3" data-lucide="book"></i>
+<span class="font-medium">📚 Rituels 2ème Degré</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Maître Card -->
+<div class="degree-card bg-white rounded-2xl shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 border-l-8 border-purple-500" data-level="3">
+<div class="p-8">
+<div class="flex items-center mb-6">
+<div class="bg-purple-100 p-4 rounded-full mr-4">
+<i class="w-8 h-8 text-purple-600" data-lucide="crown"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-800">3ème Degré R.E.A.A</h3>
+</div>
+<div class="space-y-3">
+<div class="category-item flex items-center p-3 rounded-lg hover:bg-purple-50 cursor-pointer transition-colors duration-200" data-category="adherents" data-level="3">
+<i class="w-5 h-5 text-purple-600 mr-3" data-lucide="users"></i>
+<span class="font-medium">👥 Adhérents</span>
+</div>
+<div class="category-item flex items-center p-3 rounded-lg hover:bg-purple-50 cursor-pointer transition-colors duration-200" data-category="planche_maitre" data-level="3">
+<i class="w-5 h-5 text-purple-600 mr-3" data-lucide="file-text"></i>
+<span class="font-medium">📄 Planches de Maître</span>
+</div>
+<div class="category-item flex items-center p-3 rounded-lg hover:bg-purple-50 cursor-pointer transition-colors duration-200" data-category="planche_tracee_3" data-level="3">
+<i class="w-5 h-5 text-purple-600 mr-3" data-lucide="edit"></i>
+<span class="font-medium">✏️ Planches tracées 3ème Degré</span>
+</div>
+<div class="category-item flex items-center p-3 rounded-lg hover:bg-purple-50 cursor-pointer transition-colors duration-200" data-category="mot_orateur_3" data-level="3">
+<i class="w-5 h-5 text-purple-600 mr-3" data-lucide="mic"></i>
+<span class="font-medium">🎤 Mots de l'Orateur 3ème Degré</span>
+</div>
+<div class="category-item flex items-center p-3 rounded-lg hover:bg-purple-50 cursor-pointer transition-colors duration-200" data-category="rituel_3" data-level="3">
+<i class="w-5 h-5 text-purple-600 mr-3" data-lucide="book"></i>
+<span class="font-medium">📚 Rituels 3ème Degré</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Histoire Page -->
+<div class="page-content hidden" id="histoirePage">
+<div class="bg-white rounded-2xl shadow-xl p-8">
+<div class="flex justify-between items-center mb-6">
+<h2 class="text-3xl font-bold text-gray-800 flex items-center">
+<i class="w-8 h-8 mr-3 text-blue-600" data-lucide="book-open"></i>
+                        Histoire de l'Etoile du Temple
+                    </h2>
+<button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition-colors duration-200 hidden" id="editHistoireBtn">
+<i class="w-4 h-4 inline mr-2" data-lucide="edit"></i>
+                        Modifier
+                    </button>
+</div>
+<div class="prose max-w-none" id="histoireContent">
+<p class="text-gray-600 text-lg leading-relaxed">
+                        L'histoire de notre Respectable Loge sera bientôt disponible ici...
+                    </p>
+</div>
+</div>
+</div>
+<!-- Photos & Vidéos Page -->
+<div class="page-content hidden" id="mediaPage">
+<div class="bg-white rounded-2xl shadow-xl p-8">
+<div class="flex justify-between items-center mb-6">
+<h2 class="text-3xl font-bold text-gray-800 flex items-center">
+<i class="w-8 h-8 mr-3 text-blue-600" data-lucide="camera"></i>
+                        Photos &amp; Vidéos
+                    </h2>
+<button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition-colors duration-200 hidden" id="addMediaBtn">
+<i class="w-4 h-4 inline mr-2" data-lucide="plus"></i>
+                        Ajouter Média
+                    </button>
+</div>
+<div class="space-y-4" id="mediaList">
+<p class="text-gray-600 text-center py-8">Aucun média disponible pour le moment.</p>
+</div>
+</div>
+</div>
+<!-- Document List Page -->
+<div class="page-content hidden" id="documentListPage">
+<div class="bg-white rounded-2xl shadow-xl p-8">
+<div class="flex justify-between items-center mb-6">
+<h2 class="text-3xl font-bold text-gray-800" id="documentListTitle"></h2>
+<button class="bg-gray-600 hover:bg-gray-700 text-white px-4 py-2 rounded-lg transition-colors duration-200" id="backToHomeBtn">
+<i class="w-4 h-4 inline mr-2" data-lucide="arrow-left"></i>
+                        Retour
+                    </button>
+</div>
+<div class="space-y-4" id="documentList">
+<!-- Documents will be loaded here -->
+</div>
+</div>
+</div>
+<!-- Admin Page -->
+<div class="page-content hidden" id="adminPage">
+<div class="bg-white rounded-2xl shadow-xl p-8">
+<h2 class="text-3xl font-bold text-gray-800 mb-8 flex items-center">
+<i class="w-8 h-8 mr-3 text-blue-600" data-lucide="settings"></i>
+                    Administration
+                </h2>
+<!-- Admin Navigation -->
+<div class="flex space-x-4 mb-8">
+<button class="admin-nav-btn bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold" id="adminAdherentsBtn">
+<i class="w-5 h-5 inline mr-2" data-lucide="users"></i>
+                        Adhérents
+                    </button>
+<button class="admin-nav-btn bg-gray-200 text-gray-700 px-6 py-3 rounded-lg font-semibold" id="adminDocumentsBtn">
+<i class="w-5 h-5 inline mr-2" data-lucide="file-text"></i>
+                        Documents
+                    </button>
+<button class="admin-nav-btn bg-gray-200 text-gray-700 px-6 py-3 rounded-lg font-semibold" id="adminHistoireBtn">
+<i class="w-5 h-5 inline mr-2" data-lucide="book-open"></i>
+                        Histoire
+                    </button>
+<button class="admin-nav-btn bg-gray-200 text-gray-700 px-6 py-3 rounded-lg font-semibold" id="adminMediaBtn">
+<i class="w-5 h-5 inline mr-2" data-lucide="camera"></i>
+                        Médias
+                    </button>
+</div>
+<!-- Admin Content -->
+<div id="adminContent">
+<!-- Content will be loaded here -->
+</div>
+</div>
+</div>
+</main>
+<!-- Modals -->
+<!-- Login Modal -->
+<div class="modal fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden" id="loginModal">
+<div class="bg-white rounded-2xl p-8 max-w-md w-full mx-4 shadow-2xl">
+<h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">Connexion</h3>
+<form id="loginForm">
+<div class="mb-4">
+<label class="block text-gray-700 text-sm font-bold mb-2">Matricule</label>
+<input class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500" id="loginMatricule" required="" type="text"/>
+</div>
+<div class="mb-6">
+<label class="block text-gray-700 text-sm font-bold mb-2">Date de naissance (DD/MM/YYYY)</label>
+<input class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500" id="loginPassword" placeholder="01/01/1990" required="" type="text"/>
+</div>
+<div class="flex space-x-4">
+<button class="flex-1 bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-lg font-semibold transition-colors duration-200" type="submit">
+                        Se connecter
+                    </button>
+<button class="flex-1 bg-gray-300 hover:bg-gray-400 text-gray-700 py-3 rounded-lg font-semibold transition-colors duration-200" id="cancelLoginBtn" type="button">
+                        Annuler
+                    </button>
+</div>
+</form>
+</div>
+</div>
+<!-- Logo Modal -->
+<div class="modal fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden" id="logoModal">
+<div class="bg-white rounded-2xl p-8 max-w-md w-full mx-4 shadow-2xl">
+<h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">Ajouter un Logo</h3>
+<form id="logoForm">
+<div class="mb-6">
+<label class="block text-gray-700 text-sm font-bold mb-2">URL du logo (Google Drive)</label>
+<input class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500" id="logoUrl" placeholder="https://drive.google.com/..." required="" type="url"/>
+<p class="text-sm text-gray-600 mt-2">Assurez-vous que le fichier est partagé publiquement</p>
+</div>
+<div class="flex space-x-4">
+<button class="flex-1 bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-lg font-semibold transition-colors duration-200" type="submit">
+                        Ajouter
+                    </button>
+<button class="flex-1 bg-gray-300 hover:bg-gray-400 text-gray-700 py-3 rounded-lg font-semibold transition-colors duration-200" id="cancelLogoBtn" type="button">
+                        Annuler
+                    </button>
+</div>
+</form>
+</div>
+</div>
+<!-- Scripts -->
+<script src="app.js"></script>
+<script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
